@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Accessible Visa Application</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <h1>Visa Application Form</h1>
+  <p>Take your time. We’re here to help you every step of the way.</p>
+
+  <div class="steps">
+    <div class="step active">1<br><span>Personal</span></div>
+    <div class="step">2<br><span>Documents</span></div>
+    <div class="step">3<br><span>Details</span></div>
+    <div class="step">4<br><span>Review</span></div>
+  </div>
+</header>
+
+<main>
+
+  <!-- STEP 1 -->
+  <section class="page active">
+    <h2>Personal Information</h2>
+
+    <label>First Name</label>
+    <input type="text" placeholder="As shown on passport" />
+
+    <label>Last Name</label>
+    <input type="text" placeholder="As shown on passport" />
+
+    <label>Date of Birth</label>
+    <input type="date" />
+
+    <div class="chatbox">
+      <h3>Need help?</h3>
+      <textarea placeholder="Ask about this step..."></textarea>
+      <button onclick="askBot(this)">Ask Assistant</button>
+      <div class="bot-response"></div>
+    </div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="page">
+    <h2>Upload Documents</h2>
+
+    <label>Passport Copy</label>
+    <input type="file" />
+
+    <label>Photo</label>
+    <input type="file" />
+
+    <p class="hint">Accepted formats: PDF, JPG, PNG</p>
+
+    <div class="chatbox">
+      <h3>Need help?</h3>
+      <textarea placeholder="Ask about document uploads..."></textarea>
+      <button onclick="askBot(this)">Ask Assistant</button>
+      <div class="bot-response"></div>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="page">
+    <h2>Travel Details</h2>
+
+    <label>Purpose of Travel</label>
+    <select>
+      <option>Tourism</option>
+      <option>Business</option>
+      <option>Family Visit</option>
+    </select>
+
+    <label>Expected Arrival Date</label>
+    <input type="date" />
+
+    <div class="chatbox">
+      <h3>Need help?</h3>
+      <textarea placeholder="Ask about travel details..."></textarea>
+      <button onclick="askBot(this)">Ask Assistant</button>
+      <div class="bot-response"></div>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section class="page">
+    <h2>Review & Confirm</h2>
+
+    <p>Please review your information before submitting.</p>
+
+    <label>
+      <input type="checkbox" />
+      I confirm the information is correct.
+    </label>
+
+    <div class="chatbox">
+      <h3>Need help?</h3>
+      <textarea placeholder="Ask before submitting..."></textarea>
+      <button onclick="askBot(this)">Ask Assistant</button>
+      <div class="bot-response"></div>
+    </div>
+  </section>
+
+  <!-- Navigation -->
+  <div class="nav-buttons">
+    <button onclick="prevPage()">Back</button>
+    <button onclick="nextPage()">Next</button>
+  </div>
+
+</main>
+
+<script src="try.js"></script>
+</body>
+</html>

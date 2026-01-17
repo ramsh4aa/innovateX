@@ -1,0 +1,94 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.step {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 14px;
+}
+
+.step.active {
+  background: #4f6ef7;
+  color: white;
+}
+
+main {
+  max-width: 700px;
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: block;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.chatbox {
+  margin-top: 25px;
+  background: #eef1ff;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.chatbox h3 {
+  margin-top: 0;
+}
+
+.chatbox button {
+  margin-top: 10px;
+}
+
+.bot-response {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
